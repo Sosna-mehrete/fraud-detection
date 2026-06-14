@@ -221,3 +221,5 @@ data/raw/
 data/processed/
 # Streamlit
 .streamlit/secrets.toml
+models/
+*.pkl
